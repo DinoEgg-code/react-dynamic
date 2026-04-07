@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 179" role="img" aria-label="Hero">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#0b1220" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="ring" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#a855f7" />
+      <stop offset="1" stop-color="#60a5fa" />
+    </linearGradient>
+  </defs>
+
+  <rect width="170" height="179" rx="24" fill="url(#bg)" />
+  <circle cx="85" cy="86" r="52" fill="none" stroke="url(#ring)" stroke-width="10" opacity="0.9" />
+  <circle cx="85" cy="86" r="24" fill="#0ea5e9" opacity="0.85" />
+  <path d="M45 132 C70 120, 100 120, 125 132" stroke="#e2e8f0" stroke-width="6" stroke-linecap="round" opacity="0.6" fill="none" />
+</svg>
